@@ -10,3 +10,5 @@ library(modelsummary)  ## Tablas de salida en formato LaTeX
 library(ggplot2)       ## Gramática de gráficos
 library(gridExtra)     ## Matriz de gráficas en ggplot2
 library(viridis)       ## Paleta de colores para gráficas
+
+###comment
